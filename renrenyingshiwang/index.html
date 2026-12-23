@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人影视网官网_影视资源导航与字幕_影视入口汇总</title>
+<meta name="description" content="人人影视网官网提供影视资源导航、字幕查询与剧集入口汇总，整理热门剧集、电影与资讯，帮助用户快速找到想看的内容。">
+<meta name="keywords" content="人人影视网官网,影视资源导航,字幕,剧集入口,影视资讯">
+<meta property="og:title" content="人人影视网官网_影视资源导航与字幕_影视入口汇总">
+<meta property="og:description" content="人人影视网官网提供影视资源导航、字幕查询与剧集入口汇总，整理热门剧集、电影与资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e0452f;
+  --brand-dark:#b73322;
+  --brand-soft:#ffeae5;
+  --ink:#1c1f26;
+  --ink-2:#3c4351;
+  --muted:#6b7382;
+  --line:#e6e8ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --ok:#1f8f6a;
+  --warn:#c98a12;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,31,38,.08);
+  --shadow-lg:0 18px 46px rgba(28,31,38,.14);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4vw,3rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;
+  padding:.75rem 1.25rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#ff8a4c);
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(224,69,47,.32);
+}
+.logo span.kw{color:var(--brand)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;
+}
+.nav-toggle .bar{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle .bar::before,.nav-toggle .bar::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle .bar::before{top:-6px}
+.nav-toggle .bar::after{top:6px}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.93rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .3rem .3rem .85rem;
+}
+.search-box input{
+  border:none;background:none;outline:none;width:9.5rem;
+  font-size:.88rem;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:700;
+  transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.2rem;border-radius:999px;font-weight:700;font-size:.92rem;
+  transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(224,69,47,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1c1f26 0%,#2b2233 55%,#3a1f1d 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(680px 340px at 82% 12%,rgba(224,69,47,.42),transparent 70%),
+             radial-gradient(520px 300px at 10% 90%,rgba(255,138,76,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:var(--max);margin:0 auto;
+  padding:clamp(2.5rem,6vw,5rem) 1.25rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ff8a6a}
+.hero-lead{font-size:1.05rem;color:#d7d9e2;max-width:36rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:.34rem .9rem;font-size:.83rem;color:#f2f3f7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.14);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-visual .tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(28,31,38,.78);backdrop-filter:blur(6px);
+  color:#fff;border-radius:12px;padding:.55rem .9rem;font-size:.82rem;
+  border:1px solid rgba(255,255,255,.16);
+}
+
+/* ---------- stats strip ---------- */
+.stats{
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.stats-inner{
+  max-width:var(--max);margin:0 auto;padding:1.6rem 1.25rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);letter-spacing:.5px}
+.stat small{color:var(--muted);font-size:.86rem}
+
+/* ---------- generic section ---------- */
+.section{max-width:var(--max);margin:0 auto;padding:clamp(2.6rem,5vw,4rem) 1.25rem}
+.section-head{margin-bottom:1.8rem;max-width:48rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--muted);font-size:1rem}
+
+/* ---------- filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- card grid ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f0c6bd}
+.card-media{position:relative;overflow:hidden;background:#e9ebf1}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;
+  background:rgba(28,31,38,.82);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.2rem .62rem;border-radius:8px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45em}
+.card-body p{color:var(--muted);font-size:.92rem;margin-bottom:1rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.85rem;color:var(--muted);
+}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  padding:.3rem .68rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand-soft);border-color:#f3bfb4;color:var(--brand-dark)}
+.icon-btn.saved{background:#e8f5ef;border-color:#b7e0cd;color:var(--ok)}
+
+/* ---------- about / split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split-media img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 1.4rem}
+.check-list li{
+  position:relative;padding-left:1.75rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.72rem;font-weight:900;
+}
+.quote{
+  background:#fff;border-left:4px solid var(--brand);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.1rem 1.3rem;color:var(--ink-2);font-size:.95rem;
+  box-shadow:var(--shadow);
+}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:0;list-style:none;margin:0}
+.timeline li{
+  position:relative;padding:0 0 1.6rem 2.2rem;
+  border-left:2px solid var(--line);margin-left:.6rem;
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.35rem;
+  width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.82rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.timeline h3{font-size:1.02rem;margin:.2em 0 .3em}
+.timeline p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;text-align:left;font-weight:700;font-size:.98rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .ind{
+  flex:none;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:900;font-size:1rem;
+  transition:transform .25s;
+}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.25rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1.1rem}
+
+/* ---------- newsletter ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#1c1f26,#33212b);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d7d9e2}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:12rem;padding:.8rem 1.1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+  color:#fff;outline:none;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#b9bdc9}
+.subscribe input:focus{border-color:var(--brand)}
+.subscribe-note{font-size:.82rem;color:#aeb3c0;margin-top:.7rem}
+
+/* ---------- comments ---------- */
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;
+}
+.comment-head{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem}
+.avatar{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:900;font-size:.9rem;flex:none;
+}
+.comment-head b{font-size:.93rem}
+.comment-head span{font-size:.8rem;color:var(--muted)}
+.comment p{font-size:.92rem;color:var(--ink-2);margin:0 0 .6rem}
+.comment-foot{display:flex;gap:.5rem}
+.reply-box{
+  display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);
+  color:var(--muted);font-size:.88rem;
+}
+.comment.expanded .reply-box{display:block}
+
+/* ---------- footer ---------- */
+.site-footer{background:#14171d;color:#b8bdc9;margin-top:1rem}
+.footer-inner{
+  max-width:var(--max);margin:0 auto;padding:2.6rem 1.25rem 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.88rem;color:#8d93a1;max-width:24rem}
+.site-footer h4{color:#fff;font-size:.92rem;letter-spacing:.6px;margin-bottom:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{font-size:.88rem;color:#a7adba;transition:.2s}
+.site-footer a:hover{color:#ff8a6a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7b8290;
+}
+
+/* ---------- toast & modal & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(28,31,38,.95);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,23,29,.6);
+  display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:32rem;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);
+}
+.modal-card h3{margin-bottom:.6rem}
+.modal-card p{color:var(--muted);font-size:.93rem}
+.modal-card .btn{margin-top:.6rem}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(224,69,47,.38);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:24rem}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.1rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.96rem}
+  .search-box input{width:6.5rem}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-visual{margin-top:.4rem}
+}
+@media (max-width:480px){
+  .header-actions .search-box{display:none}
+  .btn{padding:.55rem 1rem;font-size:.86rem}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"人人影视网官网",
+  "alternateName":"人人影视网官网影视资源导航",
+  "url":"https://example.com/",
+  "description":"人人影视网官网提供影视资源导航、字幕查询与剧集入口汇总，整理热门剧集、电影与资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"人人影视网官网",
+    "description":"聚集影视资源导航、字幕信息与剧集入口的影视内容服务品牌。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":{"@type":"EntryPoint","urlTemplate":"https://example.com/search?q={search_term_string}"},
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="人人影视网官网 首页">
+      <span class="logo-mark" aria-hidden="true">人</span>
+      <span>人人影视<span class="kw">网官网</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#directory">影视导航</a></li>
+        <li><a href="#about">平台解读</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+        <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索影视内容</label>
+        <input id="searchInput" type="search" placeholder="搜索剧集、电影、字幕" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span class="bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#ffb2a0">影视资源导航 · 2026</span>
+        <h1>人人影视网官网：把想看的<em>剧集与电影</em>一次找齐</h1>
+        <p class="hero-lead">人人影视网官网以清晰的分类、可靠的字幕信息与实时的更新提示，帮助观众在浩繁的影视内容中快速定位目标。从欧美新剧到亚洲电影，从剧集入口到字幕版本，一页即可看清。</p>
+        <ul class="hero-badges">
+          <li>分类清晰的影视导航</li>
+          <li>字幕版本对照</li>
+          <li>每日更新速览</li>
+          <li>移动端友好体验</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">进入影视导航</a>
+          <a class="btn btn-ghost" href="#guide" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)">查看使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影院银幕前的观众正在观看影片，呼应人人影视网官网的影视导航主题" loading="eager" width="1200" height="825">
+        <figcaption class="tag">人人影视网官网 · 影视内容一页纵览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="stats-inner">
+      <div class="stat"><b>12,800+</b><small>收录影视条目</small></div>
+      <div class="stat"><b>36</b><small>细分内容分类</small></div>
+      <div class="stat"><b>每日</b><small>更新动态推送</small></div>
+      <div class="stat"><b>4 种</b><small>字幕版本对照</small></div>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section class="section" id="directory">
+    <div class="section-head">
+      <span class="eyebrow">影视导航</span>
+      <h2>按类型浏览：人人影视网官网的影视资源导航</h2>
+      <p>导航区是人人影视网官网最常用的入口。我们按照题材、地区与形态把内容分成若干栏目，每个栏目都配有简介、更新节奏与字幕情况说明，方便你在一分钟内判断是否值得关注。</p>
+    </div>
+
+    <div class="chips" role="tablist" aria-label="内容类型筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-filter="series" role="tab" aria-selected="false">剧集</button>
+      <button class="chip" data-filter="movie" role="tab" aria-selected="false">电影</button>
+      <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+      <button class="chip" data-filter="anime" role="tab" aria-selected="false">动画</button>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-type="series" data-keywords="悬疑 剧集 欧美 字幕">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="夜晚城市街景的影视剧照，用于悬疑剧集片单展示" loading="lazy" width="900" height="563">
+          <span class="card-badge">剧集</span>
+        </div>
+        <div class="card-body">
+          <h3>悬疑剧集专栏</h3>
+          <p>收录节奏紧凑、线索密集的悬疑剧集，页面标注分季进度与字幕完整度，适合喜欢逐集追看的观众。</p>
+          <div class="card-meta">
+            <span>每周更新 · 简体字幕</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="128" aria-label="为悬疑剧集专栏点赞">♥ <span>128</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏悬疑剧集专栏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="movie" data-keywords="电影 欧美 剧情 高分">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=70" alt="电影放映机与光束的影像，代表电影栏目与高清影片入口" loading="lazy" width="900" height="563">
+          <span class="card-badge">电影</span>
+        </div>
+        <div class="card-body">
+          <h3>电影精选片单</h3>
+          <p>按年份与口碑整理的院线及独立电影片单，每部作品都附一句内容概述与时长提示，方便安排观影时间。</p>
+          <div class="card-meta">
+            <span>持续补档 · 中英字幕</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="97" aria-label="为电影精选片单点赞">♥ <span>97</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏电影精选片单">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="doc" data-keywords="纪录片 自然 人文 字幕">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="地球夜景卫星影像，用于纪录片栏目与自然人文内容展示" loading="lazy" width="900" height="563">
+          <span class="card-badge">纪录片</span>
+        </div>
+        <div class="card-body">
+          <h3>自然与人文纪录片</h3>
+          <p>聚焦自然地理与城市人文题材的纪录片，提供旁白字幕与背景资料，适合系统性的知识型观看。</p>
+          <div class="card-meta">
+            <span>整季收录 · 双语字幕</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="74" aria-label="为自然与人文纪录片点赞">♥ <span>74</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏自然与人文纪录片">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="anime" data-keywords="动画 亚洲 番剧 字幕">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="插画风格的动画角色形象，用于动画番剧栏目介绍" loading="lazy" width="900" height="563">
+          <span class="card-badge">动画</span>
+        </div>
+        <div class="card-body">
+          <h3>动画番剧专区</h3>
+          <p>整理季度番剧的更新日历与字幕组版本对照，帮助观众快速确认播出时间与对应字幕。</p>
+          <div class="card-meta">
+            <span>季度更新 · 多版本</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="156" aria-label="为动画番剧专区点赞">♥ <span>156</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏动画番剧专区">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="series" data-keywords="剧集 亚洲 都市 情感">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="城市夜景中的高楼灯光，对应都市情感剧集栏目的氛围" loading="lazy" width="900" height="563">
+          <span class="card-badge">剧集</span>
+        </div>
+        <div class="card-body">
+          <h3>都市情感剧集</h3>
+          <p>汇集都市情感与生活流题材剧集，提供分集简介与主要角色关系梳理，降低追剧门槛。</p>
+          <div class="card-meta">
+            <span>随播随更 · 简体字幕</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="63" aria-label="为都市情感剧集点赞">♥ <span>63</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏都市情感剧集">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="movie" data-keywords="电影 科幻 特效 高清">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=70" alt="星空与银河的宇宙景象，用于科幻电影栏目配图" loading="lazy" width="900" height="563">
+          <span class="card-badge">电影</span>
+        </div>
+        <div class="card-body">
+          <h3>科幻与视听大片</h3>
+          <p>侧重画面与声音表现的科幻电影片单，标注画质版本与音轨信息，适合大屏观看场景。</p>
+          <div class="card-meta">
+            <span>按口碑排序 · 高清版本</span>
+            <div class="card-actions">
+              <button class="icon-btn likeBtn" data-count="112" aria-label="为科幻与视听大片点赞">♥ <span>112</span></button>
+              <button class="icon-btn saveBtn" aria-label="收藏科幻与视听大片">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="noResult" style="display:none;color:var(--muted);text-align:center;padding:2rem 0">没有找到匹配的内容，换个关键词试试，比如“悬疑”“纪录片”或“科幻”。</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="观众在昏暗影院中专注观看屏幕，体现人人影视网官网的观看场景" loading="lazy" width="900" height="675">
+      </div>
+      <div>
+        <span class="eyebrow">平台解读</span>
+        <h2>人人影视网官网到底解决什么问题</h2>
+        <p>影视内容的分散是许多观众的共同困扰：同一部剧集，不同平台有不同版本；同一部影片，字幕质量差异明显；更新节奏更是难以判断。人人影视网官网并不追求把所有内容堆在一起，而是把“找到、看清、跟得上”这三件事拆成清晰的导航结构。</p>
+        <p>在人人影视网官网，每个栏目都会说明更新周期、字幕来源类型与推荐观看顺序。你可以先按题材筛选，再按地区缩小范围，最后对照字幕版本做出选择。这样的路径让检索成本大幅降低，也让不同需求的人群都能找到合适的入口。</p>
+        <ul class="check-list">
+          <li>栏目说明先行：进入任何分类之前，先看更新节奏与字幕情况。</li>
+          <li>条目信息统一：年份、类型、时长、字幕版本保持同一套字段。</li>
+          <li>动态与导航联动：新剧上线后，相关导航页会同步刷新。</li>
+          <li>移动端优先：在手机上单手也能完成筛选与收藏。</li>
+        </ul>
+        <div class="quote">“影视导航的价值不在于条目多，而在于你能不能在三十秒内判断出这一部值不值得点开。”—— 人人影视网官网编辑部</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / TIMELINE -->
+  <section class="section" id="news">
+    <div class="section-head">
+      <span class="eyebrow">更新动态</span>
+      <h2>近期影视资讯与栏目更新记录</h2>
+      <p>人人影视网官网的编辑团队按周整理行业动态与栏目调整，下面这些记录能帮助你了解哪些分类最近变动较大、哪些内容值得回看。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+        <h3>冬季档剧集导航全面刷新</h3>
+        <p>冬季新剧集中上线，人人影视网官网同步更新了悬疑与都市情感两个栏目的分季进度，并为每部剧集补充了首播地区与字幕版本说明，方便观众判断追剧顺序。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+        <h3>纪录片栏目新增背景资料卡</h3>
+        <p>自然与人文纪录片栏目开始提供拍摄周期、导演风格与相关书籍推荐等背景资料，让人人影视网官网的导航页不只是入口，也承担一部分内容解读的作用。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+        <h3>字幕版本对照功能上线</h3>
+        <p>针对同一部作品存在多个字幕版本的情况，站点新增了版本对照标记，区分简体、繁体与双语字幕，并注明字幕完整度，减少观众反复切换的麻烦。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+        <h3>移动端筛选按钮改版</h3>
+        <p>移动端导航筛选条重新设计为可横向滑动样式，分类数量较多时不再挤压版面。测试数据显示，手机端完成一次筛选的平均步数明显下降。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+        <h3>秋季电影片单归档完成</h3>
+        <p>秋季电影片单按口碑与类型完成归档，旧片单保留可查，新片单按季度推出。人人影视网官网的电影栏目由此形成连续的季度节奏。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="section-head">
+      <span class="eyebrow">使用指南</span>
+      <h2>三步上手：在人人影视网官网高效找到内容</h2>
+      <p>无论你是第一次访问还是长期关注，遵循下面的步骤都能让检索过程更顺畅。指南本身也能作为书签使用，下次打开直接对照。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=70" alt="手持遥控器选择影视内容，对应导航筛选的操作场景" loading="lazy" width="900" height="563">
+          <span class="card-badge">第一步</span>
+        </div>
+        <div class="card-body">
+          <h3>先定类型，再定范围</h3>
+          <p>打开导航区后先点击类型标签，把范围缩到剧集、电影、纪录片或动画。类型确定后再用关键词搜索，结果会更贴合预期，也更容易发现同一题材下的其他作品。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="山谷夜景中的星空，用于说明如何按字幕与分辨率挑选版本" loading="lazy" width="900" height="563">
+          <span class="card-badge">第二步</span>
+        </div>
+        <div class="card-body">
+          <h3>对照字幕与更新进度</h3>
+          <p>条目标注了字幕版本与更新节奏。连载中的作品重点关注更新频率，已完成的作品重点关注字幕完整度。对于多版本字幕，建议选择与自身语速习惯匹配的那一版。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="电影胶片与放映设备特写，对应收藏与追更的操作说明" loading="lazy" width="900" height="563">
+          <span class="card-badge">第三步</span>
+        </div>
+        <div class="card-body">
+          <h3>用收藏与点赞管理清单</h3>
+          <p>看到感兴趣的内容可直接收藏，点赞也会被记录。收藏列表帮助你在接下来的观看安排中快速回到目标条目，避免在多个页面之间来回切换。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于人人影视网官网的常见疑问</h2>
+      <p>以下问题来自日常咨询中频率较高的部分，涉及内容范围、字幕说明与更新节奏等。如果还有其他疑问，可以通过页面底部的反馈入口与我们联系。</p>
+    </div>
+    <div class="faq" id="faqBox">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">人人影视网官网的内容范围覆盖哪些类型？
+          <span class="ind" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>目前主要覆盖剧集、电影、纪录片与动画四大类，并在此基础上按地区与题材细分。每个栏目都设有更新节奏说明，帮助你判断某一条目是否值得持续关注。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的字幕信息是实时维护的吗？
+          <span class="ind" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>字幕信息由编辑团队按周核对，连载作品会随更新同步调整。若发现某一条目的字幕状态与实际不符，可以通过反馈入口提交说明，我们会优先处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一部作品的导航页会有多个字幕版本？
+          <span class="ind" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>不同观众的阅读习惯不同，简体、繁体与双语字幕各有适用场景。我们保留版本对照信息，让你在看到条目的同时就能确认有没有符合自己习惯的版本，减少反复切换。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何第一时间获知新剧上线？
+          <span class="ind" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>可以通过页面下方的订阅入口留下邮箱，每周会收到一次更新摘要。也可以直接关注“更新动态”栏目，栏目会记录当周的新增分类与栏目调整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">移动端使用体验与电脑端一致吗？
+          <span class="ind" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>核心功能保持一致。移动端采用折叠导航与横向筛选，主要内容区域的卡片改为单列排布，保证小屏下的可读性；搜索、收藏与点赞等操作在两端的行为一致。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="cta-band">
+      <div>
+        <h2>每周一封，影视导航与字幕动态直达</h2>
+        <p>订阅后每周会收到一次内容摘要，包含新增栏目、值得留意的片单与字幕版本变化。内容精简，随时可以退订。</p>
+      </div>
+      <div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="subscribe-note">我们尊重你的收件习惯，不会发送与影视导航无关的内容。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section class="section" id="comments" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="section-head">
+      <span class="eyebrow">观众讨论</span>
+      <h2>读者如何使用人人影视网官网</h2>
+      <p>下面是部分读者的使用反馈与建议，点击“展开回复”可以看到编辑团队的补充说明。</p>
+    </div>
+    <ul class="comment-list">
+      <li class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <b>林先生</b><span>· 3 天前</span>
+        </div>
+        <p>我主要用导航区找悬疑剧，分类说明写得很清楚，尤其是分季进度那部分，省去了我自己翻资料的时间。希望能再补充一些剧集之间的推荐顺序。</p>
+        <div class="comment-foot">
+          <button class="icon-btn replyToggle" aria-expanded="false">展开回复</button>
+          <button class="icon-btn copyLink" data-link="https://example.com/#directory">复制链接</button>
+        </div>
+        <div class="reply-box">编辑部回复：推荐顺序已经列入下个月的栏目优化计划，会以“观看顺序建议”的形式出现在悬疑剧集专栏顶部。</div>
+      </li>
+      <li class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">周</span>
+          <b>周女士</b><span>· 1 周前</span>
+        </div>
+        <p>纪录片栏目的背景资料卡很实用，看完片子再去查拍摄地，体验比单纯找入口好很多。字幕版本对照也解决了家人阅读习惯不一致的问题。</p>
+        <div class="comment-foot">
+          <button class="icon-btn replyToggle" aria-expanded="false">展开回复</button>
+          <button class="icon-btn copyLink" data-link="https://example.com/#about">复制链接</button>
+        </div>
+        <div class="reply-box">编辑部回复：感谢反馈。背景资料卡后续会补充拍摄周期与相关书籍推荐，已有的条目也会逐步补齐。</div>
+      </li>
+      <li class="comment">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <b>陈同学</b><span>· 2 周前</span>
+        </div>
+        <p>手机上用筛选很方便，横向滑动不会挤在一起。建议收藏列表增加按更新时间排序的选项，这样追更的时候更直观。</p>
+        <div class="comment-foot">
+          <button class="icon-btn replyToggle" aria-expanded="false">展开回复</button>
+          <button class="icon-btn copyLink" data-link="https://example.com/#guide">复制链接</button>
+        </div>
+        <div class="reply-box">编辑部回复：排序选项已经进入开发队列，会与移动端筛选改版一起上线，届时可以在收藏与点赞记录中切换排序方式。</div>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">人</span>
+          <span>人人影视<span style="color:#ff8a6a">网官网</span></span>
+        </a>
+        <p>人人影视网官网是一个聚焦影视资源导航、字幕信息与剧集入口的内容服务品牌，致力于让观看前的检索与判断变得简单可靠。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#directory">影视导航</a></li>
+          <li><a href="#about">平台解读</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#directory">悬疑剧集</a></li>
+          <li><a href="#directory">电影片单</a></li>
+          <li><a href="#directory">纪录片</a></li>
+          <li><a href="#directory">动画番剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">观众讨论</a></li>
+          <li><a href="#faq" id="feedbackLink">内容纠错反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人人影视网官网 · 影视导航与字幕信息参考平台</span>
+      <span>内容仅供影视信息导航参考，请支持正版观影</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">感谢你的反馈</h3>
+    <p id="modalText">我们已经收到你的反馈，编辑团队会在核对后更新对应条目的信息。</p>
+    <button class="btn btn-primary" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- filter chips + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.getAttribute('data-type') === currentFilter;
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var show = typeOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim() === ''){
+      showToast('已显示全部内容，试试“悬疑”或“科幻”');
+    } else {
+      showToast('已按关键词“' + searchInput.value.trim() + '”筛选');
+    }
+    document.getElementById('directory').scrollIntoView({behavior:'smooth'});
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- like ---------- */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* ---------- save ---------- */
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- comments expand ---------- */
+  document.querySelectorAll('.replyToggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.comment');
+      var open = item.classList.toggle('expanded');
+      btn.textContent = open ? '收起回复' : '展开回复';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  document.querySelectorAll('.copyLink').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- subscribe ---------- */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var val = (input.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    input.value = '';
+    showToast('订阅成功，每周摘要会发送到你的邮箱');
+  });
+
+  /* ---------- feedback modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var feedbackLink = document.getElementById('feedbackLink');
+  if(feedbackLink){
+    feedbackLink.addEventListener('click', function(e){
+      e.preventDefault();
+      modal.classList.add('open');
+      modalClose.focus();
+    });
+  }
+  modalClose.addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* ---------- to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
